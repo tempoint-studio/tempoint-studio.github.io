@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Логотипы · tempoint</title>
+  <meta name="claude:search" content="Галерея логотипов: по нажатию открывается карточка с идеей, палитрами и мокапами на фото, где логотип наложен с перспективой и светом. Строгий тёмный стиль, похоже на страницу айдентики в портфолио дизайнера.">
+  <meta name="description" content="Логотипы и айдентика: описание идеи, палитры и реалистичные примеры на вещах.">
+  <meta name="theme-color" content="#0c0c0d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="index.html">tempoint</a>
+      <nav aria-label="Разделы">
+        <a href="index.html#case">Боты</a>
+        <a href="logos.html" aria-current="page">Логотипы</a>
+        <a href="index.html#contact" class="nav-cta">Написать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section wrap first">
+      <header class="section-head">
+        <p class="label"><span>02</span> Логотипы</p>
+        <h1 class="h2">Знаки и айдентика.</h1>
+        <p class="lead">Нажмите на логотип: откроются идея, палитры и примеры на вещах. Логотип ложится на фото с перспективой, изгибом и светом, как в настоящей печати.</p>
+      </header>
+      <!-- Плитки рисует logos.js. Новый логотип добавляется одной записью в начале logos.js. -->
+      <div class="logo-grid" id="logoGrid"></div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">© <span id="year">2026</span> tempoint · Нячанг, Вьетнам</footer>
+
+  <!-- карточка логотипа: открывается по нажатию на плитку -->
+  <dialog id="logoSheet" class="sheet" aria-labelledby="sheetTitle">
+    <div class="sheet-card">
+      <div class="sheet-top">
+        <div>
+          <p class="label sheet-kind"></p>
+          <h3 id="sheetTitle"></h3>
+        </div>
+        <div class="sheet-nav">
+          <button type="button" class="icon-btn prev-btn" aria-label="Предыдущий логотип">‹</button>
+          <button type="button" class="icon-btn next-btn" aria-label="Следующий логотип">›</button>
+          <button type="button" class="icon-btn close-btn" aria-label="Закрыть">✕</button>
+        </div>
+      </div>
+      <div class="sheet-body">
+        <div class="previews">
+          <div class="pv pv-dark"><img alt="Логотип на тёмном фоне"></div>
+          <div class="pv pv-light"><img alt="Логотип на светлом фоне"></div>
+        </div>
+        <h4>Палитра</h4>
+        <div class="swatches" role="radiogroup" aria-label="Цветовая палитра"></div>
+        <p class="palette-note muted"></p>
+        <details class="story">
+          <summary>История и назначение</summary>
+          <div class="sheet-about"></div>
+        </details>
+        <h4>На вещах</h4>
+        <div class="mockups"></div>
+        <h4>На маленьком размере</h4>
+        <div class="sizes-row"><img alt="" style="height:24px"><img alt="" style="height:40px"><img alt="" style="height:64px"><img alt="" style="height:110px"></div>
+        <p class="note">Фото: Pexels, бесплатная лицензия. Логотип наложен с перспективой и светом фото, перекрашивается вместе с палитрой.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+  <script src="mockup.js"></script>
+  <script src="logos.js"></script>
+</body>
+</html>

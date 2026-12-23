@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tempoint · дизайн и Telegram-боты</title>
+  <meta name="claude:search" content="Портфолио дизайнера и разработчика Telegram-ботов. Главный кейс: система лояльности для бара ROOSTER в Нячанге с картой гостя, консолью сотрудников и панелью управляющего. Строгий тёмный стиль, широкие заголовки, скриншоты демо-версии.">
+  <meta name="description" content="Портфолио: дизайн, логотипы, Telegram-боты и мини-приложения для бизнеса. Кейс: система лояльности для бара ROOSTER в Нячанге.">
+  <meta name="theme-color" content="#0c0c0d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="index.html">tempoint</a>
+      <nav aria-label="Разделы">
+        <a href="index.html#case" aria-current="page">Боты</a>
+        <a href="logos.html">Логотипы</a>
+        <a href="#contact" class="nav-cta">Написать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ первый экран ============ -->
+    <section class="hero wrap">
+      <div class="hero-text">
+        <p class="label">Дизайн / Telegram-боты / Мини-приложения</p>
+        <h1>Делаю цифровые инструменты для бизнеса.</h1>
+        <p class="lead">Придумываю, рисую и собираю под ключ: от логотипа и карты гостя до бота, который ведёт клиентов, считает визиты и говорит на трёх языках.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#case">Кейс ROOSTER</a>
+          <a class="btn" href="logos.html">Логотипы</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="img/card_en.png" alt="Карта гостя ROOSTER с номером и акцией 5+1" width="1200" height="750">
+      </figure>
+    </section>
+
+    <div class="wrap">
+      <dl class="facts">
+        <div><dt>3</dt><dd>языка с автопереводом</dd></div>
+        <div><dt>5+1</dt><dd>кальян в подарок, отмечается одной кнопкой</dd></div>
+        <div><dt>1</dt><dd>консоль в чате сотрудника, без мусора</dd></div>
+      </dl>
+    </div>
+
+    <!-- ============ кейс ============ -->
+    <section id="case" class="section wrap">
+      <header class="section-head">
+        <p class="label"><span>01</span> Кейс · ROOSTER, Нячанг</p>
+        <h2>Система лояльности прямо в Telegram.</h2>
+        <p class="lead">Бару нужно было узнавать постоянных гостей, возвращать тех, кто давно не приходил, и общаться с туристами из разных стран. Без отдельного приложения и без бумажных карточек.</p>
+      </header>
+
+      <div class="showcase">
+        <figure class="panel shot">
+          <img src="img/panel_desktop.png" alt="Панель управляющего: число гостей, возвращаемость, график визитов по дням" width="2360" height="1720" loading="lazy">
+          <figcaption>Панель управляющего внутри Telegram: сводка, график визитов, поиск гостей, выгрузка в Excel.</figcaption>
+        </figure>
+
+        <div class="phone" role="img" aria-label="Консоль сотрудника в Telegram: карточка гостя и кнопки действий">
+          <div class="phone-screen">
+            <div class="tg-head">
+              <img src="img/rooster.png" alt="" class="tg-ava">
+              <div><b>ROOSTER</b><span>бот</span></div>
+            </div>
+            <div class="tg-body">
+              <div class="bubble">
+                <b>№ 0027 · Minh Tran</b><br>
+                <span class="muted">в клубе с 02.11 · визитов 9</span><br>
+                Кальяны: 5 из 5, следующий бесплатно
+                <div class="kb">
+                  <span>Чат</span><span class="hl">Бесплатный кальян</span><span>Карта</span>
+                  <span class="wide">Настройки гостя</span>
+                </div>
+              </div>
+            </div>
+            <div class="tg-input">Номер гостя или имя…</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="features">
+        <article class="feature">
+          <span class="idx">01</span>
+          <h3>Карта с номером</h3>
+          <p>Каждый гость получает номер по порядку вступления и карту. Она закреплена в чате и обновляется сама после каждого визита.</p>
+        </article>
+        <article class="feature">
+          <span class="idx">02</span>
+          <h3>Три языка</h3>
+          <p>Гость пишет по-русски, сотрудник читает по-вьетнамски, ответ уходит гостю на его языке. Интерфейс на русском, английском и вьетнамском.</p>
+        </article>
+        <article class="feature">
+          <span class="idx">03</span>
+          <h3>Акция 5+1</h3>
+          <p>Сотрудник отмечает кальян одной кнопкой, на карте закрашивается кружок. Шестой бесплатно, гостю приходит напоминание.</p>
+        </article>
+        <article class="feature">
+          <span class="idx">04</span>
+          <h3>Права и безопасность</h3>
+          <p>Сотрудники входят по одноразовому коду, управляющий выдаёт каждому только нужные права. Бот не добавляется в группы, все действия пишутся в журнал.</p>
+        </article>
+        <article class="feature">
+          <span class="idx">05</span>
+          <h3>Аналитика</h3>
+          <p>График визитов по дням, возвращаемость, кто давно не приходил. Выгрузка в Excel и Google Таблицы в одно касание.</p>
+        </article>
+        <article class="feature">
+          <span class="idx">06</span>
+          <h3>Чистый чат</h3>
+          <p>В чате сотрудника всегда одна консоль: старые сообщения удаляются сами. Рассылки всем или выборочно, каждому на его языке.</p>
+        </article>
+      </div>
+
+      <div class="duo">
+        <figure class="panel shot mobile-shot">
+          <img src="img/panel_mobile.png" alt="Мини-приложение на телефоне в тёмной теме" width="1000" height="2000" loading="lazy">
+        </figure>
+        <div class="panel role">
+          <h3>Что сделал я</h3>
+          <ul class="role-list">
+            <li><b>Дизайн.</b> Карта гостя, тёмный стиль панели, иконки и подача бренда.</li>
+            <li><b>Бот.</b> Регистрация гостей, консоль сотрудников, переписка с автопереводом, рассылки.</li>
+            <li><b>Мини-приложение.</b> Панель управляющего с графиком, фильтрами и выгрузкой.</li>
+            <li><b>Надёжность.</b> 132 автоматические проверки, ежедневные резервные копии, работа на своём сервере круглосуточно.</li>
+          </ul>
+          <dl class="stats">
+            <div><dt>3</dt><dd>языка</dd></div>
+            <div><dt>132</dt><dd>автотеста</dd></div>
+            <div><dt>24/7</dt><dd>на сервере</dd></div>
+          </dl>
+          <div class="chips">
+            <span>Python</span><span>aiogram 3</span><span>Telegram Mini Apps</span><span>SQLite</span>
+            <span>aiohttp</span><span>Pillow</span><span>Excel</span><span>Google Translate</span>
+          </div>
+        </div>
+      </div>
+      <p class="note">Скриншоты сделаны на демо-версии с вымышленными гостями.</p>
+    </section>
+
+    <!-- ============ переход к логотипам ============ -->
+    <section class="section wrap">
+      <a class="panel teaser" href="logos.html">
+        <span class="label"><span>02</span> Логотипы</span>
+        <span class="teaser-title">Знаки, палитры и примеры на вещах</span>
+        <span class="teaser-go">Смотреть →</span>
+      </a>
+    </section>
+
+    <!-- ============ что делаю ============ -->
+    <section id="skills" class="section wrap">
+      <header class="section-head">
+        <p class="label"><span>03</span> Что делаю</p>
+        <h2>Одна команда вместо трёх.</h2>
+      </header>
+      <div class="services">
+        <article class="service">
+          <h3>Дизайн</h3>
+          <p>Логотипы, карты, баннеры, меню и обложки. Рисую вручную и в Photoshop, готовлю файлы для печати и для экрана.</p>
+        </article>
+        <article class="service">
+          <h3>Telegram-боты</h3>
+          <p>Системы лояльности, запись, заказы, рассылки, поддержка клиентов. Автоперевод, если гости говорят на разных языках.</p>
+        </article>
+        <article class="service">
+          <h3>Мини-приложения</h3>
+          <p>Панели управления и витрины прямо внутри Telegram: графики, таблицы, выгрузка данных, тёмная тема.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ контакты ============ -->
+    <section id="contact" class="section wrap">
+      <div class="contact">
+        <h2>Есть задача? Давайте обсудим.</h2>
+        <p class="lead">Отвечу в течение дня. Пишу по-русски и по-английски.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://t.me/tempoint" rel="noopener">Telegram: @tempoint</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">© <span id="year">2026</span> tempoint · Нячанг, Вьетнам</footer>
+  <script src="script.js"></script>
+</body>
+</html>
