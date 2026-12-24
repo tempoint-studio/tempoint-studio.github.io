@@ -272,7 +272,8 @@ async function layerURL(base, c, art, mono) {
     out = document.createElement("canvas");
     out.width = W; out.height = Math.round(bh + gap + text.height);
     const o = out.getContext("2d");
-    o.drawImage(bird, (W - bw) / 2, 0, bw, bh);
+    // центр тяжести петуха (0.417 ширины, хвост лёгкий) ставим по центру надписи
+    o.drawImage(bird, W / 2 - bw * 0.417, 0, bw, bh);
     o.drawImage(text, 0, bh + gap);
   }
   const blob = await new Promise((r) => out.toBlob(r, "image/png"));
