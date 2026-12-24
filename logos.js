@@ -111,6 +111,7 @@ const LOGOS = [
   },
   {
     id: "nawada-a",
+    hidden: true, // на доработке: слишком много деталей для мелкого размера
     name: "NAWADA",
     title: "Башня у моря",
     kind: "Отель на побережье",
@@ -132,7 +133,8 @@ const LOGOS = [
     about: "Арка работает как окно номера: через него видно солнце, пальму и лежак под зонтом. Спокойная симметричная композиция, много воздуха.",
   },
 ];
-const SLOTS = 8; // сколько плиток в галерее вместе с пустыми
+const SHOWN = LOGOS.filter(l => !l.hidden); // hidden: true убирает логотип с сайта, запись остаётся
+const SLOTS = 4; // сколько плиток в галерее вместе с пустыми
 
 /* ================= МОКАПЫ =================
    Поверхность: quad (4 угла в процентах фото: верх-лево, верх-право, низ-право, низ-лево)
@@ -292,7 +294,7 @@ function logoURL(logo, paletteIndex, scheme, art = "full", lines = false) {
 /* ================= ГАЛЕРЕЯ ================= */
 const grid = document.getElementById("logoGrid");
 if (grid) {
-  LOGOS.forEach((logo, i) => {
+  SHOWN.forEach((logo, i) => {
     const b = document.createElement("button");
     b.type = "button";
     b.className = "logo-tile";
@@ -304,7 +306,7 @@ if (grid) {
     b.addEventListener("click", () => openSheet(i));
     grid.append(b);
   });
-  for (let k = LOGOS.length; k < SLOTS; k++) {
+  for (let k = SHOWN.length; k < SLOTS; k++) {
     const d = document.createElement("div");
     d.className = "logo-tile empty";
     d.innerHTML = `<span class="logo-thumb"><span>${String(k + 1).padStart(2, "0")}</span></span>` +
@@ -347,7 +349,7 @@ async function renderMockups(logo) {
 }
 
 function renderSheet() {
-  const logo = LOGOS[current];
+  const logo = SHOWN[current];
   const pal = logo.palettes[palette];
   sheet.querySelector(".sheet-kind").textContent = logo.kind;
   sheet.querySelector("#sheetTitle").textContent = `${logo.name} · ${logo.title}`;
@@ -355,7 +357,7 @@ function renderSheet() {
   const paras = Array.isArray(logo.about) ? logo.about : [logo.about];
   about.innerHTML = paras.map((t) => `<p>${t}</p>`).join("");
   sheet.querySelector(".prev-btn").disabled = current === 0;
-  sheet.querySelector(".next-btn").disabled = current === LOGOS.length - 1;
+  sheet.querySelector(".next-btn").disabled = current === SHOWN.length - 1;
 
   const dark = sheet.querySelector(".pv-dark"), light = sheet.querySelector(".pv-light");
   dark.style.background = pal.dark.bg; light.style.background = pal.light.bg;
@@ -376,7 +378,7 @@ function renderSheet() {
 
 function openSheet(i) {
   current = i;
-  palette = LOGOS[i].palette;
+  palette = SHOWN[i].palette;
   renderSheet();
   if (!sheet.open) sheet.showModal();
   sheet.querySelector(".sheet-body").scrollTop = 0;
@@ -389,7 +391,7 @@ if (sheet) {
   });
   sheet.querySelector(".close-btn").addEventListener("click", () => sheet.close());
   sheet.querySelector(".prev-btn").addEventListener("click", () => { if (current > 0) openSheet(current - 1); });
-  sheet.querySelector(".next-btn").addEventListener("click", () => { if (current < LOGOS.length - 1) openSheet(current + 1); });
+  sheet.querySelector(".next-btn").addEventListener("click", () => { if (current < SHOWN.length - 1) openSheet(current + 1); });
   sheet.addEventListener("click", (e) => { if (e.target === sheet) sheet.close(); });
   sheet.addEventListener("close", () => { renderToken++; });
 }
